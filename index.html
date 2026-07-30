@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#14213d">
+<title>Inventaire maison</title>
+<meta name="description" content="Inventaire des congélateurs et des vins, hors connexion, données stockées sur l’appareil.">
+<meta name="color-scheme" content="light">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+
+<!-- iOS : « Ajouter à l’écran d’accueil » -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Inventaire">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<!-- Splash screens iOS -->
+<link rel="apple-touch-startup-image" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="icons/splash-1320x2868.png">
+<link rel="apple-touch-startup-image" media="(device-width:440px) and (device-height:956px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="icons/splash-2868x1320.png">
+<link rel="apple-touch-startup-image" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="icons/splash-1290x2796.png">
+<link rel="apple-touch-startup-image" media="(device-width:430px) and (device-height:932px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="icons/splash-2796x1290.png">
+<link rel="apple-touch-startup-image" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="icons/splash-1206x2622.png">
+<link rel="apple-touch-startup-image" media="(device-width:402px) and (device-height:874px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="icons/splash-2622x1206.png">
+<link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="icons/splash-1284x2778.png">
+<link rel="apple-touch-startup-image" media="(device-width:428px) and (device-height:926px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="icons/splash-2778x1284.png">
+<link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="icons/splash-1179x2556.png">
+<link rel="apple-touch-startup-image" media="(device-width:393px) and (device-height:852px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="icons/splash-2556x1179.png">
+<link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="icons/splash-1170x2532.png">
+<link rel="apple-touch-startup-image" media="(device-width:390px) and (device-height:844px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="icons/splash-2532x1170.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="icons/splash-1242x2688.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="icons/splash-2688x1242.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="icons/splash-1125x2436.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:812px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="icons/splash-2436x1125.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="icons/splash-828x1792.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:896px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="icons/splash-1792x828.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="icons/splash-750x1334.png">
+<link rel="apple-touch-startup-image" media="(device-width:375px) and (device-height:667px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="icons/splash-1334x750.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:portrait)" href="icons/splash-1242x2208.png">
+<link rel="apple-touch-startup-image" media="(device-width:414px) and (device-height:736px) and (-webkit-device-pixel-ratio:3) and (orientation:landscape)" href="icons/splash-2208x1242.png">
+<link rel="apple-touch-startup-image" media="(device-width:820px) and (device-height:1180px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="icons/splash-1640x2360.png">
+<link rel="apple-touch-startup-image" media="(device-width:820px) and (device-height:1180px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="icons/splash-2360x1640.png">
+<link rel="apple-touch-startup-image" media="(device-width:834px) and (device-height:1194px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="icons/splash-1668x2388.png">
+<link rel="apple-touch-startup-image" media="(device-width:834px) and (device-height:1194px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="icons/splash-2388x1668.png">
+<link rel="apple-touch-startup-image" media="(device-width:1024px) and (device-height:1366px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="icons/splash-2048x2732.png">
+<link rel="apple-touch-startup-image" media="(device-width:1024px) and (device-height:1366px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="icons/splash-2732x2048.png">
+<link rel="apple-touch-startup-image" media="(device-width:768px) and (device-height:1024px) and (-webkit-device-pixel-ratio:2) and (orientation:portrait)" href="icons/splash-1536x2048.png">
+<link rel="apple-touch-startup-image" media="(device-width:768px) and (device-height:1024px) and (-webkit-device-pixel-ratio:2) and (orientation:landscape)" href="icons/splash-2048x1536.png">
+<style>
+:root{--bg:#f4f6f8;--card:#fff;--ink:#172033;--muted:#667085;--navy:#14213d;--gold:#e5a93d;--line:#e4e7ec;--red:#b42318;--green:#067647}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;min-height:100dvh;overscroll-behavior-y:none;-webkit-font-smoothing:antialiased}
+header{background:linear-gradient(135deg,#14213d,#27466f);color:#fff;padding:22px 18px;padding-top:calc(22px + env(safe-area-inset-top));padding-left:calc(18px + env(safe-area-inset-left));padding-right:calc(18px + env(safe-area-inset-right));position:sticky;top:0;z-index:20;box-shadow:0 5px 18px #0002}
+header h1{margin:0;font-size:26px} header p{margin:5px 0 0;color:#d8dfeb;font-size:14px}
+main{max-width:1150px;margin:auto;padding:18px;padding-left:calc(18px + env(safe-area-inset-left));padding-right:calc(18px + env(safe-area-inset-right))}
+.tabs{display:flex;gap:10px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:1px 1px 8px;margin-bottom:10px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{border:0;border-radius:14px;padding:13px 17px;background:#fff;color:var(--navy);font-weight:800;white-space:nowrap;box-shadow:0 2px 9px #0001;cursor:pointer}
+.tab.active{background:var(--navy);color:#fff}
+.toolbar{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:14px}
+.search{flex:1 1 280px}
+input,select,button,textarea{font:inherit;font-size:16px} /* 16px : empêche le zoom automatique de Safari iOS */
+input,select,textarea{-webkit-appearance:none;appearance:none;border-radius:11px}
+select.field{background-image:linear-gradient(45deg,transparent 50%,#667085 50%),linear-gradient(135deg,#667085 50%,transparent 50%);background-position:calc(100% - 19px) 50%,calc(100% - 13px) 50%;background-size:6px 6px,6px 6px;background-repeat:no-repeat;padding-right:36px}
+.field,.search{border:1px solid var(--line);border-radius:11px;padding:11px 12px;background:#fff;color:var(--ink);width:100%}
+.btn{border:0;border-radius:11px;padding:11px 13px;font-weight:800;cursor:pointer;min-height:44px;touch-action:manipulation}
+.btn:active{opacity:.75}
+.primary{background:var(--gold);color:#261a08} .secondary{background:#fff;color:var(--navy);border:1px solid var(--line)} .danger{background:var(--red);color:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:15px}
+.stat{background:#fff;border-radius:14px;padding:13px 15px;box-shadow:0 2px 9px #0001}
+.stat strong{display:block;font-size:22px} .stat span{font-size:12px;color:var(--muted)}
+.notice{background:#fff8e8;border:1px solid #f0d697;border-radius:13px;padding:11px 13px;margin-bottom:15px;font-size:13px;color:#694c13}
+.groups{display:grid;gap:15px}
+.group{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 2px 11px #0001}
+.grouphead{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:#fafbfc;border-bottom:1px solid var(--line)}
+.grouphead h2{margin:0;font-size:17px} .grouphead span{font-size:12px;color:var(--muted)}
+.item{display:grid;grid-template-columns:minmax(190px,1.7fr) minmax(160px,1fr) minmax(130px,.8fr) auto;gap:12px;align-items:center;padding:13px 16px;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0} .name{font-weight:800} .meta{font-size:13px;color:var(--muted);margin-top:3px} .qty{font-weight:750}
+.actions{display:flex;gap:4px} .icon{border:0;background:transparent;font-size:17px;padding:9px;min-width:42px;min-height:42px;border-radius:8px;cursor:pointer;touch-action:manipulation} .icon:hover{background:#f2f4f7}
+.empty{text-align:center;color:var(--muted);padding:34px}
+dialog{border:0;border-radius:18px;padding:0;width:min(620px,calc(100% - 24px));max-height:min(86vh,86dvh);overflow:auto;-webkit-overflow-scrolling:touch;box-shadow:0 28px 90px #0005}
+/* Repli pour Safari iOS < 15.4 (élément <dialog> non supporté) */
+dialog:not([open]){display:none}
+dialog[data-fallback]{display:block;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:100;margin:0}
+#dialogBackdrop{position:fixed;inset:0;background:#10182899;z-index:99}
+dialog::backdrop{background:#10182899}
+.modalhead{background:var(--navy);color:#fff;padding:17px 20px} .modalhead h2{margin:0;font-size:20px}
+form,.modalbody{padding:18px 20px} .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px} .full{grid-column:1/-1}
+label{display:block;font-size:13px;font-weight:800;color:#344054;margin-bottom:6px}
+.modalactions{display:flex;justify-content:flex-end;gap:9px;margin-top:18px}
+.locationrow{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--line);border-radius:12px;padding:11px 12px}
+.small{font-size:12px;color:var(--muted)}
+footer{max-width:1150px;margin:auto;padding:6px 18px calc(26px + env(safe-area-inset-bottom));color:var(--muted);font-size:12px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;justify-content:space-between}
+footer .ver{font-variant-numeric:tabular-nums;font-weight:700;color:#344054}
+#updateBar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:60;background:var(--navy);color:#fff;border-radius:14px;padding:12px 14px;display:flex;gap:10px;align-items:center;justify-content:space-between;box-shadow:0 12px 34px #0004;font-size:14px}
+#updateBar[hidden]{display:none}
+#updateBar button{border:0;border-radius:10px;padding:9px 12px;font-weight:800;background:var(--gold);color:#261a08}
+@media(max-width:760px){.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:1/-1}.item{grid-template-columns:1fr auto}.item .qty,.item .date{grid-column:1}.actions{grid-column:2;grid-row:1}.grid{grid-template-columns:1fr}.full{grid-column:1}}
+</style>
+</head>
+<body>
+<header><h1>🏠 Inventaire maison</h1><p>Congélateurs et vins — données enregistrées sur cet appareil</p></header>
+<main>
+  <div id="tabs" class="tabs"></div>
+  <div class="toolbar">
+    <input id="search" class="search" type="search" placeholder="Rechercher…">
+    <button id="addLocation" class="btn secondary">＋ Ajouter un lieu</button>
+    <button id="manageLocations" class="btn secondary">⚙️ Gérer les lieux</button>
+    <button id="importBtn" class="btn secondary">Importer</button>
+    <button id="exportBtn" class="btn secondary">Exporter</button>
+    <button id="addItem" class="btn primary">＋ Ajouter une référence</button>
+    <input id="importFile" type="file" accept=".json,application/json,text/plain" hidden>
+  </div>
+  <div class="stats">
+    <div class="stat"><strong id="refCount">0</strong><span>références</span></div>
+    <div class="stat"><strong id="groupCount">0</strong><span>sous-emplacements</span></div>
+    <div class="stat"><strong id="qtyCount">—</strong><span id="qtyLabel">inventaire</span></div>
+  </div>
+  <div id="wineNotice" class="notice" hidden></div>
+  <section id="groups" class="groups"></section>
+</main>
+<footer>
+  <span>Données stockées localement sur cet appareil — fonctionne hors connexion.</span>
+  <span class="ver">Inventaire maison — v<span id="appVersion">?</span></span>
+</footer>
+<div id="updateBar" hidden><span>Une nouvelle version est disponible.</span><button type="button" id="reloadApp">Mettre à jour</button></div>
+
+<dialog id="itemDialog">
+  <div class="modalhead"><h2 id="itemTitle">Ajouter une référence</h2></div>
+  <form id="itemForm">
+    <input id="itemId" type="hidden">
+    <div class="grid">
+      <div><label>Sous-emplacement</label><input id="zone" class="field" required placeholder="Ex. Tiroir 1 ou Carton 4"></div>
+      <div><label>Nom</label><input id="name" class="field" required></div>
+      <div><label>Quantité</label><input id="qty" class="field" placeholder="Ex. 2 portions, 250 g, 1 bouteille"></div>
+      <div><label id="dateLabel">Date</label><input id="date" class="field" placeholder="JJ/MM/AAAA"></div>
+      <div class="full"><label>Détail</label><input id="detail" class="field" placeholder="Appellation, couleur, remarque…"></div>
+    </div>
+    <div class="modalactions"><button type="button" id="cancelItem" class="btn secondary">Annuler</button><button class="btn primary">Enregistrer</button></div>
+  </form>
+</dialog>
+
+<dialog id="locationDialog">
+  <div class="modalhead"><h2 id="locationTitle">Ajouter un lieu</h2></div>
+  <form id="locationForm">
+    <input id="locationId" type="hidden">
+    <div class="grid">
+      <div class="full"><label>Nom du lieu</label><input id="locationName" class="field" required placeholder="Ex. Cave, congélateur garage"></div>
+      <div><label>Icône</label><input id="locationIcon" class="field" placeholder="📍"></div>
+      <div><label>Type</label><select id="locationKind" class="field"><option value="general">Général</option><option value="freezer">Congélateur</option><option value="wine">Vins</option></select></div>
+    </div>
+    <div class="modalactions"><button type="button" id="cancelLocation" class="btn secondary">Annuler</button><button class="btn primary">Enregistrer</button></div>
+  </form>
+</dialog>
+
+<dialog id="manageDialog">
+  <div class="modalhead"><h2>Gérer les lieux</h2></div>
+  <div class="modalbody">
+    <div id="locationList" style="display:grid;gap:9px"></div>
+    <div class="modalactions"><button id="closeManage" class="btn secondary">Fermer</button><button id="newLocationFromManage" class="btn primary">＋ Ajouter</button></div>
+  </div>
+</dialog>
+
+<script>
+const SEED={"locations": [{"id": "freezer-kitchen", "name": "Congélateur cuisine", "icon": "❄️", "kind": "freezer"}, {"id": "freezer-laundry", "name": "Congélateur buanderie", "icon": "🧊", "kind": "freezer"}, {"id": "wine-under-bed", "name": "Vins sous le lit", "icon": "🍷", "kind": "wine"}], "items": {"freezer-kitchen": [{"zone": "Tiroir 1", "name": "Sachet de glaçons plastiques", "qty": "1 sachet", "date": "", "detail": ""}, {"zone": "Tiroir 1", "name": "Glaçons cubes", "qty": "200 g", "date": "10/01/2026", "detail": "1 sachet"}, {"zone": "Tiroir 1", "name": "Brocoli cuit à l’eau", "qty": "2 portions", "date": "24/05/2026", "detail": ""}, {"zone": "Tiroir 1", "name": "Sorbet fraise", "qty": "2 portions", "date": "", "detail": ""}, {"zone": "Tiroir 1", "name": "Petit coquelet", "qty": "640 g", "date": "14/04/2026", "detail": "1 pièce"}, {"zone": "Tiroir 2", "name": "Escargots", "qty": "52", "date": "", "detail": ""}, {"zone": "Tiroir 2", "name": "Bouchées vanille/chocolat", "qty": "25", "date": "", "detail": ""}, {"zone": "Tiroir 2", "name": "Soupe de choux régime", "qty": "2 portions", "date": "12/06/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Feuilles de menthe", "qty": "1 pot de 250 g", "date": "17/01/2026 et 28/01/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Sauce champignons", "qty": "2 portions", "date": "10/06/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Fondue de poireaux", "qty": "330 g", "date": "23/02/2026", "detail": "Environ 2 portions"}, {"zone": "Tiroir 2", "name": "Feuilles de coriandre", "qty": "2 boîtes", "date": "", "detail": ""}, {"zone": "Tiroir 2", "name": "Persil émincé", "qty": "1 pot de 200 g", "date": "16/02/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Têtes d’asperges sauvages", "qty": "105 g", "date": "15/02/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Merguez", "qty": "3", "date": "07/07/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Saucisses", "qty": "2", "date": "07/07/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Oignons émincés", "qty": "1 petit pot bleu", "date": "", "detail": ""}, {"zone": "Tiroir 3", "name": "Glace vanille", "qty": "Bac d’un litre, rempli aux 9/10", "date": "11/04/2026", "detail": ""}, {"zone": "Tiroir 3", "name": "Bouchée vanille/chocolat", "qty": "1", "date": "", "detail": ""}, {"zone": "Tiroir 3", "name": "Croissants et pains au chocolat Leone", "qty": "2 croissants et 4 pains au chocolat", "date": "29/06/2026", "detail": ""}, {"zone": "Tiroir 3", "name": "Sauce crème champignons pour viande blanche", "qty": "1 petite portion", "date": "11/05/2026", "detail": ""}, {"zone": "Tiroir 3", "name": "Tranches de fromage pour raclette", "qty": "1 portion", "date": "", "detail": ""}], "freezer-laundry": [{"zone": "Tiroir 1", "name": "Sauce vin blanc échalotes", "qty": "1 × 2 portions", "date": "", "detail": "Pour diots de Savoie"}, {"zone": "Tiroir 1", "name": "Gousses d’ail épluchées", "qty": "12", "date": "", "detail": ""}, {"zone": "Tiroir 1", "name": "Pains de chez Pains et Gourmandises", "qty": "1 baguette tradition et 1 pain céréales tranché", "date": "11/04/2026 et 22/04/2026", "detail": ""}, {"zone": "Tiroir 1", "name": "Sauce échalote/bière/jus de viande", "qty": "Environ 2 portions", "date": "19/03/2026", "detail": "Pour viande blanche"}, {"zone": "Tiroir 1", "name": "Feuilles de menthe", "qty": "1 grosse boîte", "date": "15/02/2026", "detail": ""}, {"zone": "Tiroir 1", "name": "Purée d’épinards", "qty": "1 × 2 portions", "date": "../../2023", "detail": "Pour riz, par exemple"}, {"zone": "Tiroir 1", "name": "Coriandre", "qty": "1 grosse boîte", "date": "15/02/2026", "detail": ""}, {"zone": "Tiroir 1", "name": "Soupe poireaux/courgettes", "qty": "2 petites portions", "date": "08/03/2026", "detail": ""}, {"zone": "Tiroir 1", "name": "Compote pomme-figue", "qty": "350 g", "date": "02/07/2026", "detail": ""}, {"zone": "Tiroir 1", "name": "Pain croissant", "qty": "3 morceaux", "date": "13/03/2026", "detail": ""}, {"zone": "Tiroir 1", "name": "Blancs de volaille", "qty": "2 pièces, 440 g", "date": "01/04/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Sauce poivre vert", "qty": "1 × 2 portions", "date": "23/08/2024", "detail": "Pour bœuf poêlé"}, {"zone": "Tiroir 2", "name": "Haricots plats blanchis", "qty": "230 g", "date": "15/12/2025", "detail": ""}, {"zone": "Tiroir 2", "name": "Haricots plats blanchis", "qty": "260 g", "date": "15/12/2025", "detail": ""}, {"zone": "Tiroir 2", "name": "Blanc de volaille", "qty": "2 × 1, sachets séparés", "date": "?", "detail": ""}, {"zone": "Tiroir 2", "name": "Têtes d’asperges blanchies", "qty": "124 g, une belle portion", "date": "19/02/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Têtes d’asperges blanchies", "qty": "90 g", "date": "26/02/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Têtes d’asperges blanchies", "qty": "90 g", "date": "26/02/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Têtes d’asperges blanchies", "qty": "106 g", "date": "14/03/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Têtes d’asperges, belles portions × 2", "qty": "121 g et 100 g", "date": "01/03/2026 et 04/03/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Têtes d’asperges", "qty": "100 g", "date": "07/03/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Crème d’asperges", "qty": "2 × 1 portions pour deux", "date": "23/02/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Crème d’asperges", "qty": "1 belle portion", "date": "07/03/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Crème d’asperges", "qty": "1 belle portion", "date": "14/03/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Crème d’asperges", "qty": "1 belle portion", "date": "19/02/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Crème d’asperges", "qty": "1 petite portion", "date": "07/03/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Crème d’asperges", "qty": "1 belle portion", "date": "21/03/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Crème d’asperges", "qty": "1 petite portion", "date": "21/03/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Crème d’asperges (avec Skype)", "qty": "1 petite portion", "date": "05/03/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Crème d’asperges avec vraie crème", "qty": "2 belles portions", "date": "01/03/2026 et 04/03/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Pain marguerite aux céréales", "qty": "3 boules", "date": "13/03/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Pilon de poulet", "qty": "691 g, 8 pièces", "date": "23/07/2026", "detail": ""}, {"zone": "Tiroir 2", "name": "Beurre d’escargots", "qty": "Environ 7 portions", "date": "", "detail": ""}, {"zone": "Tiroir 3", "name": "Côtes de porc", "qty": "3 × 2", "date": "27/02/2026", "detail": ""}, {"zone": "Tiroir 3", "name": "Viande à kebab", "qty": "465 g", "date": "10/12/2025", "detail": ""}, {"zone": "Tiroir 3", "name": "St Hubert Oméga 3", "qty": "1 × 250 g", "date": "16/06/2026", "detail": ""}, {"zone": "Tiroir 3", "name": "Fricandelles de poulet", "qty": "2", "date": "11/03/2026", "detail": ""}, {"zone": "Tiroir 3", "name": "Beurre doux", "qty": "1 × 250 g", "date": "16/06/2026", "detail": "Périmé le 08/05/2026"}, {"zone": "Tiroir 3", "name": "Compote pomme-pêche", "qty": "330 g", "date": "30/06/2026", "detail": ""}], "wine-under-bed": [{"zone": "Carton 1", "name": "Prosecco Perlino", "detail": "Prosecco D.O.C. • Extra dry", "year": "", "qty": "2 bouteilles"}, {"zone": "Carton 1", "name": "Prosecco Selli", "detail": "Prosecco D.O.C. • Extra dry", "year": "2024", "qty": "2 bouteilles"}, {"zone": "Carton 2", "name": "Domaine de La Croix – Bastide Blanche", "detail": "Côtes de Provence • Blanc", "year": "2022", "qty": "1 bouteille"}, {"zone": "Carton 2", "name": "Pascal Bouchard", "detail": "Chablis 1er cru Beauroy • Blanc", "year": "2022", "qty": "1 bouteille"}, {"zone": "Carton 2", "name": "Château de Manissy", "detail": "Côtes du Rhône • Blanc", "year": "2022", "qty": "1 bouteille"}, {"zone": "Carton 4", "name": "Domaine Villeneuve – Happy Culteur", "detail": "Pic Saint-Loup A.O.P. • Rouge", "year": "2023", "qty": "1 bouteille"}, {"zone": "Carton 4", "name": "Château Ministre (Bio)", "detail": "Languedoc A.O.P. • Rouge", "year": "2023", "qty": "1 bouteille"}, {"zone": "Carton 4", "name": "Domaine Saint-Michel", "detail": "Corse – Sartène • Rouge", "year": "2023", "qty": "1 bouteille"}, {"zone": "Carton 4", "name": "Cantina Nosa", "detail": "Rossese Dolceacqua • Rouge", "year": "2022", "qty": "1 bouteille"}, {"zone": "Carton 4", "name": "Puy Castera", "detail": "Saint-Estèphe • Rouge", "year": "2022", "qty": "1 bouteille"}, {"zone": "Carton 5", "name": "Domaine Saint-Michel", "detail": "Corse – Sartène • Blanc", "year": "2024", "qty": "1 bouteille"}, {"zone": "Carton 5", "name": "Domaine de Montemagni – Cuvée Tradition", "detail": "Patrimonio • Blanc", "year": "2024", "qty": "1 bouteille"}, {"zone": "Carton 6", "name": "Piccini – Collezione Oro", "detail": "Chianti Superiore D.O.C.G. • Rouge", "year": "2024", "qty": "1 bouteille"}, {"zone": "Carton 7", "name": "Bière Moretti", "detail": "Italie • Blonde • 4,6 % alc.", "year": "", "qty": "1 bouteille"}, {"zone": "Carton 7", "name": "Bière 3 Monts", "detail": "Nord • Blonde • 8,5 % alc.", "year": "", "qty": "1 bouteille"}, {"zone": "Carton 7", "name": "Prosecco Allini (Lidl)", "detail": "Prosecco D.O.C. • Extra dry", "year": "", "qty": "1 bouteille"}, {"zone": "Carton 7", "name": "Prosecco Selli", "detail": "Prosecco D.O.C. • Extra dry", "year": "2024", "qty": "1 bouteille"}, {"zone": "Carton 8", "name": "Domaine de Montemagni – Cuvée Tradition", "detail": "Patrimonio • Rouge", "year": "2022", "qty": "1 bouteille"}, {"zone": "Carton 8", "name": "Domaine de Piana", "detail": "Corse • Rouge", "year": "2022", "qty": "1 bouteille"}, {"zone": "Carton 8", "name": "Domaine Fiumicicoli", "detail": "Corse – Sartène • Rouge", "year": "2023", "qty": "1 bouteille"}, {"zone": "Carton 8", "name": "Domaine de la Janasse – Terre de Bussière", "detail": "Vin de la principauté d’Orange • Rouge", "year": "2020", "qty": "1 bouteille"}, {"zone": "Carton 8", "name": "Chapoutier – Les Granilites", "detail": "Saint-Joseph • Rouge", "year": "2021", "qty": "1 bouteille"}, {"zone": "Carton 8", "name": "La Vieille Ferme", "detail": "Produit de France • Rouge", "year": "2023", "qty": "1 bouteille"}, {"zone": "Carton 9", "name": "Gorri-Sormarka", "detail": "Irouléguy • Rouge", "year": "2022", "qty": "2 bouteilles"}, {"zone": "Carton 9", "name": "Cambo Gala", "detail": "Patrimonio • Rouge", "year": "2023", "qty": "1 bouteille"}, {"zone": "Carton 9", "name": "Château Civrac Lagrange", "detail": "Pessac-Léognan • Rouge", "year": "2022", "qty": "1 bouteille"}, {"zone": "Carton 9", "name": "Pierre Usseglio – Première Pierre", "detail": "Châteauneuf-du-Pape • Rouge", "year": "2021", "qty": "1 bouteille"}, {"zone": "Carton 9", "name": "Domaine de La Croix – Éloge (Bio)", "detail": "Côtes de Provence • Rouge", "year": "2023", "qty": "1 bouteille"}, {"zone": "Carton 10", "name": "Domaine de La Croix – Éloge", "detail": "Côtes de Provence • Blanc", "year": "2024", "qty": "2 bouteilles"}, {"zone": "Carton 11", "name": "Falcaia – Chardonnay", "detail": "Venezia D.O.C. • Blanc", "year": "2025", "qty": "1 bouteille"}, {"zone": "Carton 11", "name": "Aragosta", "detail": "Vermentino di Sardegna • Blanc", "year": "2025", "qty": "1 bouteille"}, {"zone": "Carton 11", "name": "Terre Bianche – Sella et Mosca", "detail": "Vermentino di Sardegna • Blanc", "year": "2025", "qty": "2 bouteilles"}, {"zone": "Carton 12", "name": "Brumale", "detail": "Montepulciano d’Abruzzo • Rouge", "year": "2024", "qty": "1 bouteille"}, {"zone": "Carton 12", "name": "Domaine de La Croix – Éloge", "detail": "Côtes de Provence • Rouge", "year": "2022", "qty": "2 bouteilles"}, {"zone": "Carton 12", "name": "Domaine de La Croix – Bastide Blanche", "detail": "Côtes de Provence • Rouge", "year": "2022", "qty": "1 bouteille"}, {"zone": "Carton 12", "name": "Terre degli Cremi", "detail": "Montepulciano d’Abruzzo • Rouge", "year": "2023", "qty": "1 bouteille"}, {"zone": "Hors carton", "name": "Domaine de La Croix – Éloge MAGNUM", "detail": "Côtes de Provence • Rouge", "year": "2016", "qty": "1 magnum"}]}, "meta": {"wineDocumentTotal": 44, "wineCalculatedBottleEquivalents": 43, "note": "Le PDF indique un total de 44, tandis que les lignes détaillées transcrites totalisent 43 bouteilles ou magnums."}};
+const APP_VERSION="1.0.0";
+const KEY="inventaireMaisonCompletV1";
+
+/* --- Utilitaires compatibles Safari iOS --- */
+const clone=o=>JSON.parse(JSON.stringify(o));
+const uuid=()=>{
+  try{if(window.crypto&&crypto.randomUUID)return uuid()}catch(e){}
+  try{if(window.crypto&&crypto.getRandomValues){const b=crypto.getRandomValues(new Uint8Array(16));b[6]=(b[6]&15)|64;b[8]=(b[8]&63)|128;const s=[...b].map(x=>x.toString(16).padStart(2,"0")).join("");return `${s.slice(0,8)}-${s.slice(8,12)}-${s.slice(12,16)}-${s.slice(16,20)}-${s.slice(20)}`}}catch(e){}
+  return "id-"+Date.now().toString(36)+"-"+Math.random().toString(36).slice(2,10);
+};
+
+/* --- Validation : ne jamais afficher un inventaire vide si le SEED existe --- */
+function isValidStore(d){
+  if(!d||typeof d!=="object")return false;
+  if(!Array.isArray(d.locations)||!d.locations.length)return false;
+  if(!d.items||typeof d.items!=="object"||Array.isArray(d.items))return false;
+  if(!d.locations.every(l=>l&&typeof l==="object"&&typeof l.id==="string"&&l.id&&typeof l.name==="string"))return false;
+  return Object.keys(d.items).every(k=>Array.isArray(d.items[k]));
+}
+function normalize(d){
+  d.locations.forEach(l=>{if(!l.icon)l.icon="\ud83d\udccd";if(!l.kind)l.kind="general";if(!Array.isArray(d.items[l.id]))d.items[l.id]=[]});
+  Object.keys(d.items).forEach(k=>{
+    d.items[k]=d.items[k].filter(x=>x&&typeof x==="object").map(x=>({
+      id:x.id||uuid(),zone:String(x.zone||""),name:String(x.name||""),
+      qty:String(x.qty||""),date:String(x.date??x.year??""),detail:String(x.detail||"")
+    }));
+  });
+  if(!d.meta)d.meta=clone(SEED.meta||{});
+  return d;
+}
+let seedFallback=false;
+function loadStore(){
+  let raw=null;
+  try{raw=localStorage.getItem(KEY)}catch(e){console.warn("localStorage illisible",e)}
+  if(raw){
+    try{
+      const parsed=JSON.parse(raw);
+      if(isValidStore(parsed))return normalize(parsed);
+      console.warn("Sauvegarde locale invalide \u2192 rechargement du SEED.");
+    }catch(e){console.warn("Sauvegarde locale corrompue \u2192 rechargement du SEED.",e)}
+    try{localStorage.setItem(KEY+"-corrompu-"+Date.now(),raw)}catch(e){}
+    seedFallback=true;
+  }
+  return normalize(clone(SEED));
+}
+let store=loadStore();
+let currentId=(store.locations[0]&&store.locations[0].id)||null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[c]));
+const save=()=>{
+  try{localStorage.setItem(KEY,JSON.stringify(store));return true}
+  catch(e){
+    console.error("\u00c9chec d\u2019enregistrement",e);
+    alert("Impossible d\u2019enregistrer sur cet appareil.\\n\\nSafari en navigation priv\u00e9e ou m\u00e9moire pleine ? Exporte tes donn\u00e9es (bouton Exporter) pour ne rien perdre.");
+    return false
+  }
+};
+const currentLoc=()=>store.locations.find(x=>x.id===currentId);
+const currentItems=()=>store.items[currentId]||(store.items[currentId]=[]);
+
+function renderTabs(){
+  $("tabs").innerHTML=store.locations.map(l=>`<button class="tab ${l.id===currentId?"active":""}" data-id="${l.id}">${esc(l.icon||"📍")} ${esc(l.name)}</button>`).join("");
+  document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{currentId=b.dataset.id;$("search").value="";renderTabs();render();});
+}
+
+function bottleCount(items){
+  return items.reduce((sum,x)=>{
+    const m=String(x.qty||"").match(/(\d+)/);
+    return sum+(m?Number(m[1]):0);
+  },0);
+}
+
+function render(){
+  const loc=currentLoc();
+  if(!loc){$("groups").innerHTML='<div class="empty">Ajoute un premier lieu.</div>';return}
+  const q=$("search").value.trim().toLowerCase();
+  const rows=currentItems().filter(x=>[x.name,x.zone,x.qty,x.date,x.detail].join(" ").toLowerCase().includes(q));
+  const grouped=rows.reduce((a,x)=>{const k=x.zone||"Sans sous-emplacement";if(!a[k])a[k]=[];a[k].push(x);return a},{});
+  $("groups").innerHTML=Object.keys(grouped).length?Object.entries(grouped).map(([zone,items])=>`
+    <article class="group"><div class="grouphead"><h2>${esc(zone)}</h2><span>${items.length} référence${items.length>1?"s":""}</span></div>
+    ${items.map(x=>`<div class="item"><div><div class="name">${esc(x.name)}</div>${x.detail?`<div class="meta">${esc(x.detail)}</div>`:""}</div><div class="qty">${esc(x.qty||"—")}</div><div class="date meta">${x.date?esc(x.date):""}</div><div class="actions"><button class="icon" title="Modifier" onclick="editItem('${x.id}')">✏️</button><button class="icon" title="Supprimer" onclick="deleteItem('${x.id}')">🗑️</button></div></div>`).join("")}</article>`).join(""):'<div class="empty">Aucune référence trouvée.</div>';
+  $("refCount").textContent=rows.length;
+  $("groupCount").textContent=Object.keys(grouped).length;
+  if(loc.kind==="wine"){$("qtyCount").textContent=bottleCount(rows);$("qtyLabel").textContent="bouteilles / magnums calculés";$("wineNotice").hidden=false;$("wineNotice").textContent="Le PDF indique un total de 44. Les lignes détaillées transcrites dans le document totalisent 43 bouteilles ou magnums : l’écart d’une unité est conservé tel quel, sans inventer une référence."}
+  else{$("qtyCount").textContent="—";$("qtyLabel").textContent="quantités hétérogènes";$("wineNotice").hidden=true}
+  $("dateLabel").textContent=loc.kind==="wine"?"Millésime":"Date";
+}
+
+function openItem(x={}){
+  $("itemTitle").textContent=x.id?"Modifier la référence":"Ajouter une référence";
+  $("itemId").value=x.id||"";$("zone").value=x.zone||"";$("name").value=x.name||"";$("qty").value=x.qty||"";$("date").value=x.date||"";$("detail").value=x.detail||"";
+  $("itemDialog").showModal();
+}
+window.editItem=id=>{const x=currentItems().find(i=>i.id===id);if(x)openItem(x)};
+window.deleteItem=id=>{const x=currentItems().find(i=>i.id===id);if(x&&confirm(`Supprimer « ${x.name} » ?`)){store.items[currentId]=currentItems().filter(i=>i.id!==id);save();render()}};
+
+$("itemForm").onsubmit=e=>{e.preventDefault();const id=$("itemId").value;const obj={id:id||uuid(),zone:$("zone").value.trim(),name:$("name").value.trim(),qty:$("qty").value.trim(),date:$("date").value.trim(),detail:$("detail").value.trim()};if(id){const i=currentItems().findIndex(x=>x.id===id);if(i>=0)currentItems()[i]=obj}else currentItems().push(obj);save();$("itemDialog").close();render()};
+
+function openLocation(x={}){$("locationTitle").textContent=x.id?"Modifier le lieu":"Ajouter un lieu";$("locationId").value=x.id||"";$("locationName").value=x.name||"";$("locationIcon").value=x.icon||"📍";$("locationKind").value=x.kind||"general";$("locationDialog").showModal()}
+function renderLocations(){$("locationList").innerHTML=store.locations.map(l=>`<div class="locationrow"><div><strong>${esc(l.icon||"📍")} ${esc(l.name)}</strong><div class="small">${(store.items[l.id]||[]).length} référence(s)</div></div><div><button class="btn secondary" onclick="editLocation('${l.id}')">Modifier</button> <button class="btn danger" onclick="removeLocation('${l.id}')">Supprimer</button></div></div>`).join("")}
+window.editLocation=id=>{const l=store.locations.find(x=>x.id===id);if(l)openLocation(l)};
+window.removeLocation=id=>{const l=store.locations.find(x=>x.id===id);if(!l)return;const n=(store.items[id]||[]).length;if(confirm(`Supprimer « ${l.name} » et ses ${n} référence(s) ?`)){store.locations=store.locations.filter(x=>x.id!==id);delete store.items[id];if(currentId===id)currentId=store.locations[0]?.id||null;save();renderLocations();renderTabs();render()}};
+
+$("locationForm").onsubmit=e=>{e.preventDefault();const old=$("locationId").value;if(old){const l=store.locations.find(x=>x.id===old);l.name=$("locationName").value.trim();l.icon=$("locationIcon").value.trim()||"📍";l.kind=$("locationKind").value}else{const id="loc-"+uuid();store.locations.push({id,name:$("locationName").value.trim(),icon:$("locationIcon").value.trim()||"📍",kind:$("locationKind").value});store.items[id]=[];currentId=id}save();$("locationDialog").close();renderLocations();renderTabs();render()};
+
+$("search").oninput=render;$("addItem").onclick=()=>openItem();$("cancelItem").onclick=()=>$("itemDialog").close();
+$("addLocation").onclick=()=>openLocation();$("cancelLocation").onclick=()=>$("locationDialog").close();
+$("manageLocations").onclick=()=>{renderLocations();$("manageDialog").showModal()};$("closeManage").onclick=()=>$("manageDialog").close();$("newLocationFromManage").onclick=()=>openLocation();
+
+$("exportBtn").onclick=()=>{const blob=new Blob([JSON.stringify(store,null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="inventaire-maison-"+new Date().toISOString().slice(0,10)+".json";a.click();URL.revokeObjectURL(a.href)};
+$("importBtn").onclick=()=>$("importFile").click();
+$("importFile").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const imported=JSON.parse(await f.text());if(!isValidStore(imported))throw new Error("format");if(confirm("Remplacer les données actuelles par cette sauvegarde ?")){store=normalize(imported);currentId=(store.locations[0]&&store.locations[0].id)||null;save();renderLocations();renderTabs();render()}}catch{alert("Fichier de sauvegarde invalide.")}e.target.value=""};
+
+Object.keys(store.items).forEach(k=>store.items[k].forEach(x=>{if(!x.id)x.id=uuid()}));
+save();renderTabs();render();
+
+/* ---- Version affichée dans le pied de page ---- */
+$("appVersion").textContent=APP_VERSION;
+if(seedFallback)console.info("Inventaire restauré depuis le SEED (98 références).");
+
+/* ---- Repli <dialog> pour Safari iOS < 15.4 ---- */
+(function(){
+  const proto=window.HTMLDialogElement&&window.HTMLDialogElement.prototype;
+  if(proto&&typeof proto.showModal==="function")return;
+  let backdrop=null;
+  document.querySelectorAll("dialog").forEach(d=>{
+    d.setAttribute("data-fallback","");
+    d.showModal=function(){
+      if(!backdrop){backdrop=document.createElement("div");backdrop.id="dialogBackdrop";document.body.appendChild(backdrop)}
+      backdrop.style.display="block";d.setAttribute("open","");document.body.style.overflow="hidden";
+    };
+    d.close=function(){d.removeAttribute("open");if(backdrop)backdrop.style.display="none";document.body.style.overflow=""};
+  });
+})();
+
+/* ---- Service worker : fonctionnement hors connexion ---- */
+if("serviceWorker" in navigator&&location.protocol!=="file:"){
+  window.addEventListener("load",()=>{
+    navigator.serviceWorker.register("service-worker.js").then(reg=>{
+      reg.addEventListener("updatefound",()=>{
+        const sw=reg.installing;if(!sw)return;
+        sw.addEventListener("statechange",()=>{
+          if(sw.state==="installed"&&navigator.serviceWorker.controller)$("updateBar").hidden=false;
+        });
+      });
+    }).catch(e=>console.warn("Service worker non enregistré",e));
+    $("reloadApp").onclick=()=>{
+      navigator.serviceWorker.getRegistration().then(r=>{
+        if(r&&r.waiting)r.waiting.postMessage({type:"SKIP_WAITING"});
+        setTimeout(()=>location.reload(),250);
+      });
+    };
+    let refreshing=false;
+    navigator.serviceWorker.addEventListener("controllerchange",()=>{if(refreshing)return;refreshing=true;location.reload()});
+  });
+}
+</script>
+</body></html>
